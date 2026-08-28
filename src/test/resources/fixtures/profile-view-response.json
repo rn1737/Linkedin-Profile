@@ -1,0 +1,96 @@
+{
+  "profile": {
+    "firstName": "Sundar",
+    "lastName": "Pichai",
+    "headline": "CEO at Google and Alphabet",
+    "summary": "Sundar Pichai is the CEO of Alphabet and its subsidiary Google.",
+    "locationName": "San Francisco Bay Area",
+    "miniProfile": {
+      "picture": {
+        "rootUrl": "https://media.licdn.com/dms/image/v2/C4D03AQ/",
+        "artifacts": [
+          {
+            "width": 800,
+            "height": 800,
+            "fileIdentifyingUrlPathSegment": "sundar-pic-800.jpg"
+          }
+        ]
+      },
+      "backgroundImage": {
+        "rootUrl": "https://media.licdn.com/dms/image/v2/C4D03AQ/",
+        "artifacts": [
+          {
+            "width": 1200,
+            "height": 400,
+            "fileIdentifyingUrlPathSegment": "sundar-bg-1200.jpg"
+          }
+        ]
+      }
+    }
+  },
+  "positionView": {
+    "elements": [
+      {
+        "title": "CEO",
+        "companyName": "Google",
+        "locationName": "Mountain View, CA",
+        "description": "Leading Google products and engineering.",
+        "timePeriod": {
+          "startDate": {
+            "year": 2015,
+            "month": 8
+          }
+        }
+      }
+    ]
+  },
+  "educationView": {
+    "elements": [
+      {
+        "schoolName": "Stanford University",
+        "degreeName": "MS",
+        "fieldOfStudy": "Materials Science and Engineering",
+        "timePeriod": {
+          "startDate": {
+            "year": 1993
+          },
+          "endDate": {
+            "year": 1995
+          }
+        }
+      }
+    ]
+  },
+  "skillView": {
+    "elements": [
+      {
+        "name": "Product Management"
+      },
+      {
+        "name": "Distributed Systems"
+      }
+    ]
+  },
+  "certificationView": {
+    "elements": [
+      {
+        "name": "Executive Leadership",
+        "authority": "Stanford Executive Program",
+        "licenseNumber": "SEP-1234",
+        "url": "https://stanford.edu/verify/1234"
+      }
+    ]
+  },
+  "languageView": {
+    "elements": [
+      {
+        "name": "English",
+        "proficiency": "NATIVE_OR_BILINGUAL"
+      },
+      {
+        "name": "Tamil",
+        "proficiency": "NATIVE_OR_BILINGUAL"
+      }
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "data": {
+    "*elements": [
+      "urn:li:fsd_profile:ACoAAABBBCCCDDD"
+    ]
+  },
+  "included": [
+    {
+      "$type": "com.linkedin.voyager.dash.identity.profile.Profile",
+      "entityUrn": "urn:li:fsd_profile:ACoAAABBBCCCDDD",
+      "publicIdentifier": "satyanadella",
+      "firstName": "Satya",
+      "lastName": "Nadella",
+      "headline": "Chairman and CEO at Microsoft",
+      "locationName": "Greater Seattle Area",
+      "summary": "Satya Nadella is Chairman and Chief Executive Officer of Microsoft.",
+      "profilePicture": {
+        "$type": "com.linkedin.voyager.dash.identity.profile.PhotoFilterPicture",
+        "displayImageReference": {
+          "vectorImage": {
+            "rootUrl": "https://media.licdn.com/dms/image/v2/D5603AQ/",
+            "artifacts": [
+              {
+                "width": 200,
+                "height": 200,
+                "fileIdentifyingUrlPathSegment": "profile-displayphoto-shrink_200_200/0/12345?e=123"
+              },
+              {
+                "width": 800,
+                "height": 800,
+                "fileIdentifyingUrlPathSegment": "profile-displayphoto-shrink_800_800/0/12345?e=123"
+              }
+            ]
+          }
+        }
+      },
+      "backgroundPicture": {
+        "$type": "com.linkedin.voyager.dash.identity.profile.PhotoFilterPicture",
+        "displayImageReference": {
+          "vectorImage": {
+            "rootUrl": "https://media.licdn.com/dms/image/v2/D5603AQ/",
+            "artifacts": [
+              {
+                "width": 1000,
+                "height": 500,
+                "fileIdentifyingUrlPathSegment": "profile-displaybackgroundimage-shrink_1000_500/0/67890?e=123"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "$type": "com.linkedin.voyager.dash.identity.profile.Position",
+      "entityUrn": "urn:li:fsd_position:1",
+      "title": "Chairman and CEO",
+      "companyName": "Microsoft",
+      "locationName": "Redmond, Washington",
+      "description": "Leading Microsoft into the new era of AI.",
+      "dateRange": {
+        "start": {
+          "year": 2014,
+          "month": 2
+        }
+      }
+    },
+    {
+      "$type": "com.linkedin.voyager.dash.identity.profile.Position",
+      "entityUrn": "urn:li:fsd_position:2",
+      "title": "Executive Vice President, Cloud and Enterprise",
+      "companyName": "Microsoft",
+      "locationName": "Redmond, Washington",
+      "description": "Led the transformation to cloud infrastructure and services.",
+      "dateRange": {
+        "start": {
+          "year": 2011,
+          "month": 1
+        },
+        "end": {
+          "year": 2014,
+          "month": 2
+        }
+      }
+    },
+    {
+      "$type": "com.linkedin.voyager.dash.identity.profile.Education",
+      "entityUrn": "urn:li:fsd_education:1",
+      "schoolName": "The University of Chicago Booth School of Business",
+      "degreeName": "Master of Business Administration (MBA)",
+      "fieldOfStudy": "Business",
+      "dateRange": {
+        "start": {
+          "year": 1995
+        },
+        "end": {
+          "year": 1997
+        }
+      },
+      "description": "Concentrations in Strategy and Finance"
+    },
+    {
+      "$type": "com.linkedin.voyager.dash.identity.profile.Education",
+      "entityUrn": "urn:li:fsd_education:2",
+      "schoolName": "University of Wisconsin-Milwaukee",
+      "degreeName": "Master of Science (MS)",
+      "fieldOfStudy": "Computer Science",
+      "dateRange": {
+        "start": {
+          "year": 1988
+        },
+        "end": {
+          "year": 1990
+        }
+      }
+    },
+    {
+      "$type": "com.linkedin.voyager.dash.identity.profile.Skill",
+      "entityUrn": "urn:li:fsd_skill:1",
+      "name": "Cloud Computing"
+    },
+    {
+      "$type": "com.linkedin.voyager.dash.identity.profile.Skill",
+      "entityUrn": "urn:li:fsd_skill:2",
+      "name": "Enterprise Software"
+    },
+    {
+      "$type": "com.linkedin.voyager.dash.identity.profile.Skill",
+      "entityUrn": "urn:li:fsd_skill:3",
+      "name": "Strategic Leadership"
+    },
+    {
+      "$type": "com.linkedin.voyager.dash.identity.profile.Certification",
+      "entityUrn": "urn:li:fsd_certification:1",
+      "name": "Certified Cloud Architect",
+      "authority": "Microsoft Learn",
+      "licenseNumber": "MS-998877",
+      "url": "https://learn.microsoft.com/credentials/cert-1",
+      "dateRange": {
+        "start": {
+          "year": 2020,
+          "month": 6
+        }
+      }
+    },
+    {
+      "$type": "com.linkedin.voyager.dash.identity.profile.Language",
+      "entityUrn": "urn:li:fsd_language:1",
+      "name": "English",
+      "proficiency": "NATIVE_OR_BILINGUAL"
+    },
+    {
+      "$type": "com.linkedin.voyager.dash.identity.profile.Language",
+      "entityUrn": "urn:li:fsd_language:2",
+      "name": "Telugu",
+      "proficiency": "NATIVE_OR_BILINGUAL"
+    }
+  ]
+}

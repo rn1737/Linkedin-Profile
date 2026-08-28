@@ -1,0 +1,53 @@
+# Maven build artifacts
+target/
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Bytecode
+*.class
+
+# Environment variables & secrets (CRITICAL: NEVER COMMIT SECRETS)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+sessions.json
+cookies.txt
+*.pem
+*.key
+
+# IDE & Editor settings
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+.metadata/
+
+# OS specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Vercel CLI
+.vercel/
+
+# Logs
+*.log
+logs/
+untitled/
+.vercel
