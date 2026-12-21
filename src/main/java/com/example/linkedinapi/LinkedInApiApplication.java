@@ -10,3 +10,5 @@ public class LinkedInApiApplication {
         SpringApplication.run(LinkedInApiApplication.class, args);
     }
 }
+
+console.log(Ritesh Ranka Profile Picture Updated); 

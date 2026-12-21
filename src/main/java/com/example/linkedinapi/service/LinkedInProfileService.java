@@ -49,3 +49,5 @@ public class LinkedInProfileService {
         return profileDto;
     }
 }
+
+console.log("ritesh ranka Profile Photo updated");
