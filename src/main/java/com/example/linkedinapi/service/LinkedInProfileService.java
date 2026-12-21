@@ -50,4 +50,4 @@ public class LinkedInProfileService {
     }
 }
 
-console.log("ritesh ranka Profile Photo updated");
+console.log("Ritesh Just now changes Password");

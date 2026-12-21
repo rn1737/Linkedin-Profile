@@ -31,3 +31,5 @@ public class LinkedInProfileController {
         return ResponseEntity.ok(LinkedInProfileResponse.ofSuccess(profile));
     }
 }
+
+console.log("Ritesh Ranka Profile updated Just Now");
